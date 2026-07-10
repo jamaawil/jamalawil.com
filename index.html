@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build & Ship an AI Product in 7 Days, No Code — Jamal Awil</title>
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plusjakartasans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<style id="ja-inline-css">@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500 800;font-display:swap;src:url(/assets/fonts/plusjakartasans-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/inter-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500 600;font-display:swap;src:url(/assets/fonts/jetbrainsmono-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;} @font-face{font-family:'Jakarta Fallback';src:local('Arial'),local('Liberation Sans'),local('Helvetica Neue'),local('Roboto');size-adjust:106.28%;ascent-override:97.67%;descent-override:20.89%;line-gap-override:0%;} @font-face{font-family:'Inter Fallback';src:local('Arial'),local('Liberation Sans'),local('Helvetica Neue'),local('Roboto');size-adjust:107.51%;ascent-override:90.11%;descent-override:22.44%;line-gap-override:0%;} :root{ --navy:#0A2540; --navy2:#11324D; --olive:#7A8F3A; --olive-d:#5E7029; --sage:#A8C45C; --sage-pale:#DDE7BD; --ink:#1c2417; --muted:#5b6a55; --line:#e6ebdc; --bg:#FBFCF7; --bg2:#F2F5EA; --card:#fff; --white:#fff; --display:'Plus Jakarta Sans','Jakarta Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --body:'Inter','Inter Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --mono:'JetBrains Mono',ui-monospace,'Cascadia Mono','Courier New',monospace; --grad:linear-gradient(135deg,#7A8F3A 0%,#A8C45C 100%); --grad-hero:linear-gradient(150deg,#0A2540 0%,#1E3A5F 52%,#5E7029 128%); --shadow:0 24px 60px -28px rgba(10,37,64,.32); } *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;} html{scroll-behavior:smooth;} body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;} img{max-width:100%;display:block;} a{color:inherit;text-decoration:none;} .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;} a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--sage);outline-offset:2px;border-radius:6px;} .wrap{max-width:1120px;margin:0 auto;padding:0 24px;} .narrow{max-width:760px;margin-left:auto;margin-right:auto;} .center{text-align:center;} h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.03em;line-height:1.06;color:var(--navy);} h1{font-weight:800;font-size:clamp(34px,5.4vw,62px);letter-spacing:-.04em;} h2{font-weight:800;font-size:clamp(28px,4vw,46px);} h3{font-weight:700;font-size:clamp(20px,2.4vw,28px);} .card-h{font-weight:700;font-size:clamp(20px,2.4vw,28px);letter-spacing:-.03em;} p{font-size:clamp(16px,1.5vw,18px);} .eyebrow{font-family:var(--body);font-weight:700;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive-d);} .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;} .u{ text-decoration:line-through;text-decoration-color:var(--olive);text-decoration-thickness:3px;color:var(--muted);} .lede{font-family:var(--display);font-weight:500;font-size:clamp(18px,2vw,23px);line-height:1.5;color:var(--muted);letter-spacing:-.01em;} .sec{padding:clamp(56px,8vw,104px) 0;} .sec.alt{background:var(--bg2);} .sec.navy{background:var(--navy);color:#eaf0e2;} .sec.navy h2,.sec.navy h3{color:#fff;} .sec.navy .lede{color:rgba(234,240,226,.8);} .kicker{display:inline-block;margin-bottom:18px;} .abar{background:var(--navy);color:#fff;text-align:center;font-size:13.5px;font-weight:600;letter-spacing:.02em;padding:10px 16px;font-family:var(--body);} .abar b{color:var(--sage);} .nav{position:sticky;top:0;z-index:50;background:rgba(251,252,247,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);} .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;} .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;letter-spacing:-.04em;font-size:18px;color:var(--navy);} .ja{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:var(--grad);color:#0A2540;font-weight:800;font-size:16px;} .nav-links{display:flex;align-items:center;gap:28px;} .nav-links a{font-weight:600;font-size:15px;color:var(--navy);opacity:.85;} .nav-links a:hover{opacity:1;color:var(--olive-d);} @media(max-width:760px){.nav-links a:not(.btn){display:none;}} .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:-.01em;color:#06182a;background:var(--grad);padding:14px 26px;border-radius:100px;border:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 12px 28px -10px rgba(122,143,58,.6);} .btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(122,143,58,.7);} .btn-lg{font-size:clamp(17px,2vw,21px);padding:20px 40px;} .btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line);box-shadow:none;} .sec.navy .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3);} .btn-block{display:flex;width:100%;justify-content:center;} .cta-sub{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:14px;letter-spacing:.02em;} .hero .cta-sub{color:#cdd9c4;} .sec.navy .cta-sub{color:rgba(234,240,226,.72);} .pulse{position:relative;z-index:0;} .pulse::after{content:"";position:absolute;left:0;top:0;right:0;bottom:0;border-radius:inherit;background:var(--grad);z-index:-1;animation:ja-pulse 2.4s cubic-bezier(.4,0,.2,1) infinite;} @keyframes ja-pulse{0%{transform:scale(1);opacity:.5;}70%{transform:scale(1.18);opacity:0;}100%{transform:scale(1.18);opacity:0;}} .hero{background:var(--grad-hero);color:#eef3e7;padding:clamp(40px,6vw,72px) 0 clamp(56px,8vw,96px);} .hero h1{color:#fff;} .hero .eyebrow{color:var(--sage);} .hero .lede{color:rgba(238,243,231,.85);margin-top:20px;} .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,56px);align-items:center;} @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}} .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;} .hero-badges span{font-family:var(--mono);font-size:12px;color:#0A2540;background:linear-gradient(135deg,#A8C45C,#DDE7BD);padding:7px 13px;border-radius:100px;font-weight:600;} .vsl{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#08111d;aspect-ratio:16/9;border:1px solid rgba(255,255,255,.12);} .vsl video,.vsl iframe{width:100%;height:100%;display:block;object-fit:cover;border:0;} .vsl-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(120% 120% at 50% 0%,#13314e 0%,#0A2540 70%);color:#cdd9c4;text-align:center;padding:24px;} .vsl-ph .play{width:78px;height:78px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(122,143,58,.7);} .vsl-ph .play::after{content:'';border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #0A2540;margin-left:5px;} .vsl-ph .lab{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);} .vsl-ph .note{font-size:13.5px;color:rgba(205,217,196,.78);max-width:34ch;} .cd{display:flex;gap:12px;justify-content:flex-start;margin:24px 0;} .hero .cd{justify-content:flex-start;} .cd .u{all:unset;} .cd .unit{background:rgba(255,255,255,.07);border:1px solid rgba(168,196,92,.3);border-radius:12px;padding:14px 16px;min-width:76px;text-align:center;} .sec:not(.hero):not(.navy) .cd .unit{background:#fff;border-color:var(--line);} .cd .v{font-family:var(--mono);font-weight:600;font-size:30px;line-height:1;color:var(--sage);font-variant-numeric:tabular-nums;} .sec:not(.hero):not(.navy) .cd .v{color:var(--olive-d);} .cd .l{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:7px;} .sec:not(.hero):not(.navy) .cd .l{color:var(--muted);} .grid{display:grid;gap:20px;} .g2{grid-template-columns:1fr 1fr;} .g3{grid-template-columns:repeat(3,1fr);} @media(max-width:820px){.g2,.g3{grid-template-columns:1fr;}} .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 1px 2px rgba(10,37,64,.04);} .pain{border-left:3px solid var(--olive);} .pain h3{font-size:19px;margin-bottom:8px;} .pain p{font-size:15.5px;color:var(--muted);} .confirm-badge{width:86px;height:86px;border-radius:50%;background:var(--grad);color:#0A2540;font-size:44px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;box-shadow:0 18px 44px -12px rgba(168,196,92,.65);} .step-n{width:40px;height:40px;border-radius:11px;background:var(--grad);color:#0A2540;font-family:var(--display);font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;} .learn{list-style:none;max-width:1000px;margin:34px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px;} @media(max-width:760px){.learn{grid-template-columns:1fr;max-width:640px;}} .learn li{position:relative;padding-left:44px;font-size:clamp(15px,1.5vw,17.5px);line-height:1.5;} .learn li::before{content:'\2713';position:absolute;left:0;top:1px;color:#0A2540;background:var(--grad);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;} .learn li b{font-family:var(--display);} .fit{display:grid;grid-template-columns:1fr 1fr;gap:20px;} @media(max-width:760px){.fit{grid-template-columns:1fr;}} .fit .col{border-radius:16px;padding:28px;border:1px solid var(--line);background:#fff;} .fit .col.no{background:#faf7f3;} .fit .col-h{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px;color:var(--navy);} .fit .yes .col-h{color:var(--olive-d);} .fit .no .col-h{color:#985234;} .fit ul{list-style:none;display:grid;gap:11px;} .fit li{font-size:15.5px;padding-left:26px;position:relative;color:var(--ink);} .fit .yes li::before{content:'\2713';color:var(--olive-d);font-weight:800;position:absolute;left:0;} .fit .no li::before{content:'\00d7';color:#985234;font-weight:800;position:absolute;left:0;} .bio{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center;} @media(max-width:760px){.bio{grid-template-columns:1fr;}} .bio .avatar{aspect-ratio:1;border-radius:20px;background:var(--grad-hero);display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--display);font-weight:800;font-size:72px;box-shadow:var(--shadow);} .quote{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;} .quote p{font-family:var(--display);font-weight:500;font-size:17px;line-height:1.5;color:var(--ink);} .quote .who{margin-top:16px;font-size:13.5px;color:var(--olive-d);font-weight:700;font-family:var(--mono);} .stat{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,68px);letter-spacing:-.04em;line-height:.95;} .statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;} @media(max-width:680px){.statrow{grid-template-columns:1fr;gap:28px;}} .optin{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(28px,4vw,44px);box-shadow:var(--shadow);max-width:620px;margin:0 auto;} .sec.navy .optin{background:#0e2236;border-color:rgba(168,196,92,.25);} .field{margin-bottom:14px;} .field label{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;} .sec.navy .field label{color:rgba(234,240,226,.78);} .field input{width:100%;font-family:var(--body);font-size:16px;padding:15px 18px;border-radius:12px;border:1.5px solid var(--line);background:#fbfcf7;color:var(--ink);} .field input:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 4px rgba(122,143,58,.12);} .sec.navy .field input{background:#0a1c2e;border-color:rgba(255,255,255,.18);color:#fff;} .formnote{font-size:12.5px;color:var(--muted);margin-top:12px;text-align:center;} .sec.navy .formnote{color:rgba(234,240,226,.72);} .faq{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;} @media(max-width:760px){.faq{grid-template-columns:1fr;max-width:640px;}} .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;} .faq summary{list-style:none;cursor:pointer;padding:20px 24px;font-family:var(--display);font-weight:700;font-size:17px;color:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:16px;} .faq summary::-webkit-details-marker{display:none;} .faq summary::after{content:'+';font-size:24px;color:var(--olive-d);font-weight:400;} .faq details[open] summary::after{content:'\2013';} .faq .a{padding:0 24px 22px;color:var(--muted);font-size:15.5px;} .final{background:var(--grad-hero);color:#fff;text-align:center;} .final h2{color:#fff;} .slidein{position:fixed;right:20px;bottom:20px;z-index:90;width:min(370px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 70px -20px rgba(10,37,64,.5);padding:24px;transform:translateY(140%);opacity:0;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;} .slidein.show{transform:translateY(0);opacity:1;} .slidein .x{position:absolute;top:8px;right:8px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:none;background:none;font-size:24px;line-height:1;color:var(--muted);cursor:pointer;border-radius:10px;} .slidein .x:hover{color:var(--ink);background:var(--bg2);} .slidein .eyebrow{font-size:12px;} .slidein .si-title{font-family:var(--display);font-weight:800;font-size:21px;color:var(--navy);margin:8px 0 6px;letter-spacing:-.02em;line-height:1.15;} .slidein p{font-size:14px;color:var(--muted);margin-bottom:14px;} .slidein input{width:100%;font-size:15px;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);margin-bottom:10px;font-family:var(--body);color:var(--ink);} .slidein input:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 4px rgba(122,143,58,.12);} .slidein .btn{width:100%;justify-content:center;font-size:15px;padding:13px;} .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:80;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 16px;display:none;} .sticky-cta .btn{width:100%;justify-content:center;} @media(max-width:760px){.sticky-cta{display:block;} body{padding-bottom:76px;}} .footer{background:#08131f;color:#9fb0a2;padding:48px 0 40px;font-size:14px;} .footer a{color:var(--sage);display:inline-block;padding:7px 4px;} .footer a:hover{color:#c4d68f;} .footer .fine{font-size:12px;color:#8b988d;margin-top:18px;line-height:1.6;max-width:760px;} .footer .brand{color:#fff;margin-bottom:14px;} hr.soft{border:none;border-top:1px solid var(--line);margin:0;} .tag{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--olive-d);background:rgba(122,143,58,.1);border:1px solid rgba(122,143,58,.25);border-radius:100px;padding:6px 14px;} .sec.navy .tag{color:var(--sage);background:rgba(168,196,92,.12);border-color:rgba(168,196,92,.3);} @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;} .pulse::after{display:none;} .slidein{transition:none;} }</style>
+<meta name="description" content="Learn the 5-move, no-code method to build and ship a real, paying AI product in 7 days. A live masterclass for capable, non-technical professionals.">
+<link rel="canonical" href="https://jamalawil.com/">
+<meta name="theme-color" content="#0A2540">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jamal Awil">
+<meta property="og:title" content="Build & Ship an AI Product in 7 Days, No Code — Jamal Awil">
+<meta property="og:description" content="Learn the 5-move, no-code method to build and ship a real, paying AI product in 7 days. A live masterclass for capable, non-technical professionals.">
+<meta property="og:url" content="https://jamalawil.com/">
+<meta property="og:image" content="https://jamalawil.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build & Ship an AI Product in 7 Days, No Code — Jamal Awil">
+<meta name="twitter:description" content="Learn the 5-move, no-code method to build and ship a real, paying AI product in 7 days. A live masterclass for capable, non-technical professionals.">
+<meta name="twitter:image" content="https://jamalawil.com/assets/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"The 7-Day AI Sprint Masterclass","description":"Learn the 5-move, no-code method to build and ship a real, paying AI product in 7 days. A live masterclass for capable, non-technical professionals.","provider":{"@type":"Person","name":"Jamal Awil","url":"https://jamalawil.com/"},"hasCourseInstance":{"@type":"CourseInstance","name":"Build the App That Replaces Your Job in 7 Days","courseMode":"Online","startDate":"2026-07-17T20:00:00-04:00","courseWorkload":"PT2H","url":"https://jamalawil.com/","instructor":{"@type":"Person","name":"Jamal Awil"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://jamalawil.com/"}}}</script>
+</head>
+<body>
+>
+<div class="abar">New &nbsp;·&nbsp; The 7-Day AI Sprint Masterclass is open — <b>reserve your seat &rarr;</b></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><span class="ja">ja</span> Jamal Awil</a>
+  <nav class="nav-links"><a href="/webinar">Masterclass</a><a href="#playbook">Free Playbook</a><a href="#about">About</a><a class="btn" href="/webinar">Reserve my seat</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap"><div class="hero-grid">
+  <div>
+    <div class="eyebrow">Jamal Awil · The 7-Day AI Sprint</div>
+    <h1 style="margin-top:14px;">Ship the AI product that <span class="hl">changes your life</span> — in 7 days.</h1>
+    <p class="lede">I help capable professionals who can't code use AI to build and ship real, paying software in a single week. No engineering team. No funding. No permission required.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;">
+      <a class="btn btn-lg" href="/webinar">Reserve your masterclass seat &rarr;</a>
+      <a class="btn btn-lg btn-ghost" href="#playbook">Get the free playbook</a>
+    </div>
+    <div class="hero-badges"><span>412 trained</span><span>38 shipped last quarter</span><span>No code required</span></div>
+  </div>
+  <div>
+    <div class="card" style="background:#0e2236;border-color:rgba(168,196,92,.25);color:#eaf0e2;">
+      <span class="tag" style="color:var(--sage);background:rgba(168,196,92,.12);border-color:rgba(168,196,92,.3);">Featured live masterclass</span>
+      <h2 class="card-h" style="color:#fff;margin:16px 0 6px;">Build the App That Replaces Your Job in 7 Days</h2>
+      <p style="color:rgba(234,240,226,.78);font-size:15.5px;">The exact 5-move, no-code method — taught live in two hours.</p>
+      <div class="cd" data-deadline="2026-07-17T20:00:00-04:00" style="margin:18px 0;">
+        <div class="unit" data-u="d"><div class="v">00</div><div class="l">Days</div></div>
+        <div class="unit" data-u="h"><div class="v">00</div><div class="l">Hours</div></div>
+        <div class="unit" data-u="m"><div class="v">00</div><div class="l">Mins</div></div>
+      </div>
+      <a class="btn btn-block" href="/webinar">Reserve my seat &rarr;</a>
+      <div class="cta-sub" style="color:rgba(234,240,226,.7);text-align:center;">Friday, July 17 - 8:00 PM ET</div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="sec alt" style="padding-top:clamp(36px,5vw,56px);padding-bottom:clamp(36px,5vw,56px);"><div class="wrap">
+  <div class="statrow">
+    <div><div class="stat hl">412</div><p class="lede" style="margin-top:6px;">people trained in the method</p></div>
+    <div><div class="stat hl">38</div><p class="lede" style="margin-top:6px;">shipped a profitable product last quarter</p></div>
+    <div><div class="stat hl">7 days</div><p class="lede" style="margin-top:6px;">idea → live, paying product</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap narrow center">
+  <span class="tag kicker">Why this, why now</span>
+  <h2>The barrier that kept you out just <span class="hl">fell.</span></h2>
+  <p class="lede" style="margin-top:18px;">For two decades, building software meant learning to code, hiring engineers, or giving away half your company to a technical co-founder. All three were closed doors for people like us. In the last 18 months the cost of building real software dropped about 95% — and almost nobody has noticed. I teach capable, non-technical people how to walk through that open door and ship something that's theirs.</p>
+</div></section>
+
+<section class="sec alt" id="playbook"><div class="wrap narrow center">
+  <span class="tag kicker">Free guide</span>
+  <h2>The 7-Day AI Sprint Playbook</h2>
+  <p class="lede" style="margin-top:14px;">The exact 5-component framework, the niche-filter checklist, and the day-by-day build map — the same system my students use to ship in a week. Free. Enter your details and I'll send it straight to your inbox.</p>
+  <form class="optin ck" action="#" method="post" style="margin-top:30px;">
+    <div class="field"><label for="ja-fname">First name</label><input id="ja-fname" type="text" name="fields[first_name]" placeholder="Your first name" required></div>
+    <div class="field"><label for="ja-email">Email address</label><input id="ja-email" type="email" name="email_address" placeholder="you@email.com" required></div>
+    <button class="btn btn-lg btn-block" type="submit">Send me the playbook &rarr;</button>
+    <div class="formnote">Free PDF. You'll also get masterclass updates — unsubscribe anytime.</div>
+  </form>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap"><div class="bio">
+  <div class="avatar">ja</div>
+  <div>
+    <span class="tag kicker">About Jamal</span>
+    <h2>I'm not a coder. I'm a pattern hunter.</h2>
+    <p class="lede" style="margin-top:14px;">Twelve years in operations, a degree with nothing to do with software, and a stubborn belief that the people closest to a problem should be the ones who build the tool for it. I've taught this method to 412 people, watched exactly where they stall, and distilled it into five moves anyone can run in a week.</p>
+    <p style="margin-top:16px;color:var(--muted);">If I can do this — and I'm telling you I'm nothing special — you can too. Start with the free playbook, then come build with me live.</p>
+    <div style="margin-top:22px;"><a class="btn" href="/webinar">Reserve your masterclass seat &rarr;</a></div>
+  </div>
+</div></div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="center"><span class="tag kicker">Proof</span><h2>Built in a week. Paying ever since.</h2></div>
+  <div class="grid g3" style="margin-top:40px;">
+    <div class="quote"><p>"14 law firms paying $79/month by week nine. I haven't looked at a job board since."</p><div class="who">Marcus R.</div></div>
+    <div class="quote"><p>"$4,300/month from a dental-office reporting tool — built in nap-time windows while I kept my job."</p><div class="who">Priya N.</div></div>
+    <div class="quote"><p>"Never wrote a line of code. Quit the day my HVAC intake app cleared my salary."</p><div class="who">Devon K.</div></div>
+  </div>
+</div></section>
+
+<section class="sec final"><div class="wrap narrow center">
+  <h2>Your move.</h2>
+  <p class="lede" style="margin-top:16px;color:rgba(255,255,255,.85);">Grab the free playbook, or reserve your seat for the live masterclass and learn to build the one thing no quarterly review can take away.</p>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:26px;">
+    <a class="btn btn-lg pulse" href="/webinar">Reserve my masterclass seat &rarr;</a>
+    <a class="btn btn-lg btn-ghost" href="#playbook">Get the free playbook</a>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="brand" style="display:flex;align-items:center;gap:10px;"><span class="ja">ja</span> Jamal Awil</div>
+  <div>jamalawil.com · <a href="/webinar">Masterclass</a> · <a href="#playbook">Free Playbook</a></div>
+  <p class="fine">Results and examples shown are illustrative and are not a guarantee of income — outcomes depend on your effort and market. By submitting your email you agree to receive updates; unsubscribe anytime. © Jamal Awil. All rights reserved.</p>
+</div></footer>
+
+<aside class="slidein"><button class="x" type="button" aria-label="Close">&times;</button>
+  <div class="eyebrow">Free download</div>
+  <h2 class="si-title">Get the 7-Day AI Sprint Playbook</h2>
+  <p>The 5-component framework + the day-by-day build map. Straight to your inbox.</p>
+  <form class="ck" action="#" method="post">
+    <label class="sr-only" for="ja-si-fname">First name</label>
+    <input id="ja-si-fname" type="text" name="fields[first_name]" placeholder="First name" required>
+    <label class="sr-only" for="ja-si-email">Email address</label>
+    <input id="ja-si-email" type="email" name="email_address" placeholder="Email address" required>
+    <button class="btn" type="submit">Send it to me &rarr;</button>
+  </form>
+</aside>
+<div class="sticky-cta"><a class="btn" href="/webinar">Reserve my masterclass seat &rarr;</a></div>
+<script id="ja-inline-js">
+(function(){
+  // countdown
+  function tick(){
+    document.querySelectorAll('.cd[data-deadline]').forEach(function(cd){
+      var t=new Date(cd.getAttribute('data-deadline')).getTime();
+      if(isNaN(t))return;
+      var d=Math.max(0,t-Date.now()),s=Math.floor(d/1000);
+      var dd=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
+      var m={d:dd,h:hh,m:mm,s:ss};
+      cd.querySelectorAll('[data-u]').forEach(function(u){var v=m[u.getAttribute('data-u')];u.querySelector('.v').textContent=(v<10?'0':'')+v;});
+    });
+  }
+  setInterval(tick,1000);tick();
+  // slide-in opt-in
+  var si=document.querySelector('.slidein');
+  if(si){
+    var dismissed=false;try{dismissed=localStorage.getItem('ja_si')==='1';}catch(e){}
+    var shown=false;
+    function showSi(){if(shown||dismissed)return;shown=true;si.classList.add('show');}
+    setTimeout(showSi,18000);
+    window.addEventListener('scroll',function(){if((window.scrollY+window.innerHeight)/document.body.scrollHeight>0.45)showSi();},{passive:true});
+    var x=si.querySelector('.x');if(x)x.addEventListener('click',function(){si.classList.remove('show');try{localStorage.setItem('ja_si','1');}catch(e){}});
+  }
+  // ConvertKit forms: let native POST happen; if a data-redirect is set and fetch works, capture then redirect.
+  document.querySelectorAll('form.ck').forEach(function(f){
+    f.addEventListener('submit',function(ev){
+      var redirect=f.getAttribute('data-redirect');
+      if(!redirect)return; // native submit to ConvertKit
+      ev.preventDefault();
+      var fd=new FormData(f);
+      fetch(f.action,{method:'POST',body:fd,mode:'no-cors'}).finally(function(){window.location.href=redirect;});
+    });
+  });
+})();
+</script>
+</body>
+</html>
